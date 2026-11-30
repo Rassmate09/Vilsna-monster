@@ -1,14 +1,19 @@
 .container{
+    font-family: "Dynapuff", sans-serif;
+    background-color: rgb(248, 42, 1);
     display: grid;
-    grid-template-columns: 25% 50% 25%;
-    grid-template-rows: 30% 40% 30%;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: 10% auto auto auto;
     grid-template-areas: 
-    "header header header"
+    "header . . "
     "main main main"
+    "aside aside aside"
     "footer footer footer";
 
     
 }
+
+
 
 header{
     grid-area: header;
@@ -20,5 +25,23 @@ main{
 
 footer{
     grid-area: footer;
+    text-align: center;
 }
+
+h1{
+    text-align: center;
+}
+
+aside{
+    grid-area: aside;
+}
+
+.Left{
+    text-align: left;
+}
+
+.Right{
+    text-align: right;
+}
+
 
