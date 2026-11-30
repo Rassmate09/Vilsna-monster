@@ -10,15 +10,26 @@
     
 }
 
-header{
+.header{
     grid-area: header;
 }
 
-main{
+.main{
     grid-area: main;
 }
 
-footer{
+.footer{
     grid-area: footer;
 }
 
+.div10{
+  border-radius: 25px;
+  width: 200px;
+  height: 150px;
+  display:grid;
+  grid-template-columns: 1fr;
+}
+.div11{
+    display:grid;
+    grid-template-columns: 1fr;
+}
