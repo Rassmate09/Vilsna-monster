@@ -1,19 +1,45 @@
 .container{
     font-family: "Dynapuff", sans-serif;
-    background-color: rgb(248, 42, 1);
+    background-color: rgb(1, 248, 236);
     display: grid;
-    grid-template-columns: auto auto auto;
-    grid-template-rows: 10% auto auto auto;
+    grid-template-columns: 17% 17% auto auto auto;
+    grid-template-rows: 30% auto auto auto;
     grid-template-areas: 
-    "header . . "
-    "main main main"
-    "aside aside aside"
-    "footer footer footer";
+    "header header header header header"
+    ". . . main aside"
+    "footer footer footer footer footer";
+}
 
+
+footer img{
+    display: flex;
+    justify-self: left;
+    align-self: left;
     
 }
 
 
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 300px;
+    list-style-type: none;
+}
+
+ul li{
+    background-color: orange;
+    border-color: orange;
+    border-radius: 2cm;
+    
+    
+}
+
+img.center{
+    display: flex;
+    justify-self: center;
+    align-self: center;
+}
 
 header{
     grid-area: header;
@@ -40,9 +66,7 @@ aside{
     text-align: left;
 }
 
-.Right{
-    text-align: right;
-}
+
 
 
 .div10{
