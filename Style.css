@@ -29,9 +29,8 @@ nav ul{
 
 ul li{
     background-color: orange;
-    border-color: orange;
-    border-radius: 2cm;
-    
+    border-radius: 20px;
+    width: 100%;
     
 }
 
