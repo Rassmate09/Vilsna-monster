@@ -22,9 +22,105 @@
             <h2>Hitta din nya monsterkompis!</h2>
             <p>Fyra vilsna monster letar efter ett nytt hem</p>
             <div class="monster-grid">
+                <article class="monster-card fizzlewump">
+                    <h3> Fizzöewump, den känsliga</h3>
+                    <div class="monster-sympol">☁️</div>
+                    <p><strong>Ras:</strong>Lila Molnbärare</p>
+                    <p><em>Nimbus Lugubrist</em></p>
+                    <div class="facts">
+                        <p><strong>Att veta innan adoption:</strong></p>
+                        <ul>
+                            <li>Blir rädd för höga ljud och gråter lila moln</li>
+                            <li>Äter bara regnbågsfärger sockervad</li>
+                            <li>Behöver minst 8 timmar kramar om dagen</li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="adopt('Fizzlewump')">
+                        Adoptera Fizzlewump
+                    </button>  
+                </article>
+                <article class="monster-card grokk">
+                    <h3>Grokk, den vresiga</h3>
+                    <div class="Monster symbol">🐸</div>
+                    <p><strong>Ras:</strong>Halsbrytargroda</p>
+                    <p><em>Crankus saltans</em></p>
+                    <div class="facts">
+                        <p><strong> Att veta innan adoption:</strong></p>
+                        <ul>    
+                            <li>Klagar på vädret oavsett hur det är.</li>
+                            <li>Samlar ludd från gamla tröjor.</li>
+                            <li>Måste ha en egen gunstol</li>
+                        </ul>
+                    </div>
+                    <button onclick="adopt('Grokk')">
+                        Adoptera Grook
+                    </button>
+                </article>
+
+                <article class="monster-card penelope">
+                    <h3>Puffball penelope</h3>  
+                    <div class="monster-sympol">✨</div>
+                    <p><strong>Ras:</strong>Fjunig Fladdrump</p>
+                    <p><em>Fluffus maximus</em></p>
+                    <div class="facts">
+                        <P><strong>Att veta innan adoption</strong></P>
+                        <ul>
+                            <li>Lyser upp när någom berättar ett dåligt skämt</li>
+                            <li>Äter bara gamla, tvättande strumpir</li>
+                            <li>behöver ett litet och diskret badkar</li>
+                        </ul>
+                    </div>
+                    <button onclick="adopt('Puffball penelope')">
+                        Adoptera penelope
+                    </button>
+                </article>
                 
+                <acticle class="monster-card blobbert">
+                    <h3>Blobbert, den oorganiserade</h3>    
+                    <div class="monster-symbol">🟠</div>
+                    <p><strong>Ras:</strong>Självlysande slemdump</p>
+                    <p><em>Glitterus amnesiacus</em></p>
+
+                    <div class="facts">
+                        <p><strong>Att veta innan adoption</strong></p>
+                        <ul>
+                            <li>Blir orolig av att behöva ha en bestämd form.</li>
+                            <li>Äter metallföremål som skedar och nycklar.</li>
+                            <li>Behöver en minnessnöre i varje rum.</li>
+                        </ul>
+                    </div>
+                    <button onclick="adopt('Blobbert')">
+                        Adoptera blobbert
+                    </button>
+                </acticle>   
             </div>
         </section>
      </main>
 
+     <div id="Adoption-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-button" onclick="closemodal()">❌</button>   
+            <h2>Adoptionansökan</h2>
+            <p>Du vill adoptera:<strong id=monster-name></strong></p>
+            <form id="adoption-form">
+                <label>
+                    <input type="checkbox" required>
+                    Jag har läst och förstått monstrets särskilda behov.
+                </label>
+
+                <p>Är du rädd för något?</p>
+                <input type="text" placeholder="skriv ditt svar här">
+                <p>Hur mycket ost har du hemma?</p>
+                <input type="text" placeholder=" skriv ditt svar här">
+
+                <button type="submit">skicka ansökan</button>
+            </form>
+            <p id="confirmation" hidden>
+                Tack monster! Din adoptionansökan är mottagen
+            </p>
+         </div>
+     </div>
+     <script src="script.js"></script>
 </body>
+</html>
